@@ -1,4 +1,4 @@
-# Spotbook
+# SpotBook
 
 **Team Members:** Sirasit (Pum) Thitirattanakorn (solo)
 
@@ -41,8 +41,8 @@ Built with SwiftUI, MapKit, CoreLocation, PhotosUI, and SwiftData. iOS 17+.
 ## Project Structure
 
 ```
-NeighborhoodSpotJournal/
-  NeighborhoodSpotJournalApp.swift   App entry, SwiftData container, tab bar
+SpotBook/
+  SpotBookApp.swift                  App entry, SwiftData container, tab bar
   Spot.swift                         @Model + SpotCategory (colors, icons)
   LocationManager.swift              CLLocationManager wrapper
   SpotMapView.swift                  Map home screen
@@ -53,13 +53,11 @@ NeighborhoodSpotJournal/
 
 ## Setup
 
-1. Xcode: File > New > Project > iOS App. Name it `NeighborhoodSpotJournal`, Interface SwiftUI, Storage None.
-2. Delete the generated `ContentView.swift` and `NeighborhoodSpotJournalApp.swift`, then drag in the files from this folder.
-3. Target > Info > add `Privacy - Location When In Use Usage Description` with a short reason, e.g. "Used to save spots at your current location."
-4. Target > General > Display Name: `Spotbook`.
-5. Set the deployment target to iOS 17.0 or later and run.
+1. Open `SpotBook.xcodeproj` in Xcode 16 or later.
+2. Pick an iPhone simulator and press Cmd+R.
+3. In the Simulator, set a location with Features > Location > Apple (or Custom Location).
 
-In the Simulator, set a location with Features > Location > Custom Location (or Apple).
+To run on a real iPhone, pick your team under Signing & Capabilities first.
 
 ## Attribution
 
