@@ -24,22 +24,7 @@ Built with SwiftUI, MapKit, CoreLocation, PhotosUI, and SwiftData. iOS 17+.
 
 ## Wireframes
 
-```
- Map (Home)                 Spots List                 Spot Detail                Add / Edit Spot
-+----------------------+   +----------------------+   +----------------------+   +----------------------+
-| My Spots          +  |   | (≡)  Spots        +  |   | < Back         Edit  |   | Cancel New Spot Save |
-|                      |   | [ Search...        ] |   | [   hero photo     ] |   | PHOTO                |
-|   (☕)      (🌳)      |   | [img] Blue Bottle    |   | Ritual Coffee        |   |  [ Add Photo ]       |
-|        (●) you       |   |       Cafe  ★★★★☆    |   | ☕ Cafe              |   | DETAILS              |
-|  (🔭)                |   | [img] Bernal Hill    |   | ★★★★★                |   |  Title  [        ]   |
-|            (✨)      |   |       Viewpoint ★★★★★ |   | 🏢 Valencia, Mission |   |  Category  Cafe >    |
-|                      |   | [img] Dolores Park   |   | Notes text...        |   |  Rating   ★★★☆☆      |
-|              [◎]     |   |       Park  ★★★★☆    |   | [  small map     ]   |   | LOCATION             |
-|----------------------|   |----------------------|   | [ Get Directions ]   |   |  Use Current Loc.    |
-|  Map   |   Spots     |   |  Map   |   Spots     |   |                      |   |  [ Search place  ]   |
-+----------------------+   +----------------------+   +----------------------+   | NOTES  [         ]   |
-                                                                                 +----------------------+
-```
+![Spotbook wireframes](Spotbook-wireframes.png)
 
 ## Work Estimates (solo)
 
